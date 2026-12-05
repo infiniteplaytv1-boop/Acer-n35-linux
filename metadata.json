@@ -1,0 +1,6 @@
+{
+  "name": "Acer N35 Linux Builder",
+  "description": "Genuine ARMv4T Linux 5.15, HaRET bootloader, RAM-cached Alpine-musl rootfs, and 32GB SDHC build artifacts for the Acer N35 S3C2410 handheld.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
